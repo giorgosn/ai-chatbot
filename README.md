@@ -15,6 +15,30 @@
 </p>
 <br/>
 
+## About This Project
+
+This is a full-featured AI chatbot application built with Next.js 14 and the Vercel AI SDK. It provides a modern, production-ready template for building conversational AI interfaces with support for multiple LLM providers, persistent chat history, and secure authentication.
+
+### What It Does
+
+- Enables real-time conversations with AI models (OpenAI, Anthropic, Cohere, and more)
+- Saves chat history and user data using Vercel Postgres
+- Provides secure user authentication via NextAuth.js
+- Offers a polished UI built with shadcn/ui and Tailwind CSS
+- Supports file uploads and storage through Vercel Blob
+
+### Quick Start
+
+**To deploy immediately:** Click the "Deploy with Vercel" button in the [Deploy Your Own](#deploy-your-own) section below.
+
+**To run locally:**
+1. Clone this repository
+2. Follow the setup instructions in the [Running locally](#running-locally) section
+3. Configure your environment variables (API keys, database, auth secrets)
+4. Run `pnpm install` and `pnpm dev` to start the development server
+
+<br/>
+
 ## Features
 
 - [Next.js](https://nextjs.org) App Router
